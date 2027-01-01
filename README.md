@@ -14,17 +14,17 @@ React (finance-web) -> ApiGateway -> the right service -> that service's own dat
 | Folder | What it does | Address |
 | --- | --- | --- |
 | `frontend/finance-web` | The React + TypeScript screens people use. It only talks to the gateway. | http://localhost:5173 |
-| `ApiGateway` | The front door. It passes each request to the right service and has no business rules. | https://localhost:7000 |
-| `IdentityService` | Registration, login and permissions. | https://localhost:7048 |
-| `AccountService` | Bank accounts, wallets and balances. | https://localhost:7002 |
-| `TransactionService` | Income, expenses and transfers. | https://localhost:7003 |
-| `BudgetService` | Spending limits and savings goals. | https://localhost:7004 |
-| `AIService` | Later: explains spending and suggests savings. | https://localhost:7005 |
-| `ReportingService` | Later: monthly reports and exports. | https://localhost:7006 |
-| `NotificationService` | Later: emails and alerts. | https://localhost:7007 |
-| `BankIntegrationService` | Later: connecting real bank accounts. | https://localhost:7008 |
-| `BuildingBlocks` | Shared code the services use. It never runs by itself. | |
-| `*.Tests` | Automated tests, one project for each of the four core services. | |
+| `Gateway/ApiGateway` | The front door. It passes each request to the right service and has no business rules. | https://localhost:7000 |
+| `Services/IdentityService` | Registration, login and permissions. | https://localhost:7001 |
+| `Services/AccountService` | Bank accounts, wallets and balances. | https://localhost:7002 |
+| `Services/TransactionService` | Income, expenses and transfers. | https://localhost:7003 |
+| `Services/BudgetService` | Spending limits and savings goals. | https://localhost:7004 |
+| `Services/AIService` | Later: explains spending and suggests savings. | https://localhost:7005 |
+| `Services/ReportingService` | Later: monthly reports and exports. | https://localhost:7006 |
+| `Services/NotificationService` | Later: emails and alerts. | https://localhost:7007 |
+| `Services/BankIntegrationService` | Later: connecting real bank accounts. | https://localhost:7008 |
+| `Shared/BuildingBlocks` | Shared code the services use. It never runs by itself. | |
+| `Test` | Automated tests, one project for each of the four core services. | |
 | `infrastructure/docker` | Later: files that start everything in containers. | |
 | `infrastructure/messaging` | Later: RabbitMQ setup, for messages between services. | |
 

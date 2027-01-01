@@ -1,0 +1,6 @@
+@IdentityService_HostAddress = http://localhost:5201
+
+GET {{IdentityService_HostAddress}}/api/identity/status
+Accept: application/json
+
+###

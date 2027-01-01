@@ -1,8 +1,24 @@
 <Solution>
-  <Folder Name="/Gateway/" />
-  <Folder Name="/Services/">
-    <Project Path="IdentityService/IdentityService.csproj" />
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway/ApiGateway/ApiGateway.csproj" />
   </Folder>
-  <Folder Name="/Shared/" />
-  <Folder Name="/Test/" />
+  <Folder Name="/Services/">
+    <Project Path="Services/AIService/AIService.csproj" />
+    <Project Path="Services/AccountService/AccountService.csproj" />
+    <Project Path="Services/BankIntegrationService/BankIntegrationService.csproj" />
+    <Project Path="Services/BudgetService/BudgetService.csproj" />
+    <Project Path="Services/IdentityService/IdentityService.csproj" />
+    <Project Path="Services/NotificationService/NotificationService.csproj" />
+    <Project Path="Services/ReportingService/ReportingService.csproj" />
+    <Project Path="Services/TransactionService/TransactionService.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/BuildingBlocks/BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="Test/AccountService.Tests/AccountService.Tests.csproj" />
+    <Project Path="Test/BudgetService.Tests/BudgetService.Tests.csproj" />
+    <Project Path="Test/IdentityService.Tests/IdentityService.Tests.csproj" />
+    <Project Path="Test/TransactionService.Tests/TransactionService.Tests.csproj" />
+  </Folder>
 </Solution>
