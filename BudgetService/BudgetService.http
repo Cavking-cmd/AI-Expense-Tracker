@@ -1,0 +1,6 @@
+@BudgetService_HostAddress = http://localhost:5204
+
+GET {{BudgetService_HostAddress}}/api/budgets/status
+Accept: application/json
+
+###

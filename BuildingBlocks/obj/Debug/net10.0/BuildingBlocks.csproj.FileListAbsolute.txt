@@ -1,0 +1,12 @@
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\bin\Debug\net10.0\BuildingBlocks.deps.json
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\bin\Debug\net10.0\BuildingBlocks.dll
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\bin\Debug\net10.0\BuildingBlocks.pdb
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.AssemblyInfoInputs.cache
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.AssemblyInfo.cs
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.csproj.CoreCompileInputs.cache
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.dll
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\refint\BuildingBlocks.dll
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.pdb
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\ref\BuildingBlocks.dll
+C:\Users\obalo\Desktop\Finance App\FinancePlatform\BuildingBlocks\obj\Debug\net10.0\BuildingBlocks.sourcelink.json

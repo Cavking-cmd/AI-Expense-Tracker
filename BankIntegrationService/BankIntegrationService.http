@@ -1,0 +1,6 @@
+@BankIntegrationService_HostAddress = http://localhost:5208
+
+GET {{BankIntegrationService_HostAddress}}/api/bank-connections/status
+Accept: application/json
+
+###

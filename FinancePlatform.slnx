@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Gateway/" />
+  <Folder Name="/Services/">
+    <Project Path="IdentityService/IdentityService.csproj" />
+  </Folder>
+  <Folder Name="/Shared/" />
+  <Folder Name="/Test/" />
+</Solution>

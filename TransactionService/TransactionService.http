@@ -1,0 +1,6 @@
+@TransactionService_HostAddress = http://localhost:5203
+
+GET {{TransactionService_HostAddress}}/api/transactions/status
+Accept: application/json
+
+###
