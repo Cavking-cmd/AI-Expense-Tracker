@@ -4,3 +4,23 @@ GET {{TransactionService_HostAddress}}/api/transactions/status
 Accept: application/json
 
 ###
+
+@BaseUrl = {{TransactionService_HostAddress}}/api/transactions
+
+### Save an expense
+POST {{BaseUrl}}
+Content-Type: application/json
+
+{
+  "amount": 24.50,
+  "type": "Expense",
+  "category": "Food",
+  "date": "2027-01-01",
+  "note": "Groceries"
+}
+
+### List all transactions, newest first
+GET {{BaseUrl}}
+Accept: application/json
+
+###

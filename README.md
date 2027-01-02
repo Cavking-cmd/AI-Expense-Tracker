@@ -38,6 +38,18 @@ React (finance-web) -> ApiGateway -> the right service -> that service's own dat
 | `Services` | The business rules, such as "an expense must be more than zero". |
 | `Data` | The database connection (Entity Framework Core). |
 
+`TransactionService` is the first service with real code. It uses the same layout as the e-commerce and church portal projects, in place of the empty `Dtos`, `Models` and `Data` folders:
+
+| Folder | What goes in it |
+| --- | --- |
+| `Controllers` | The endpoints. They call the service and choose the status code. |
+| `Services` | The business rules (`Interfaces` and `Implementations`). |
+| `Repositories` | The only code that queries the database (`Interfaces` and `Implementations`). |
+| `DataContext` | The Entity Framework Core connection and column rules. |
+| `Core/Entities` | What gets stored, such as `Transaction`. |
+| `Core/Dtos` | The shapes coming in and going out, and `BaseResponse`. |
+| `Migrations` | Generated steps that create the database tables. |
+
 ## Inside the frontend's `src`
 
 | Folder | What goes in it |
@@ -59,5 +71,14 @@ The empty `.gitkeep` files only hold empty folders in place for Git. Delete one 
 1. In Visual Studio, right-click the solution and choose **Configure Startup Projects**.
 2. Choose **Multiple startup projects**, then set `ApiGateway` and `TransactionService` to **Start**.
 3. Press F5 and open https://localhost:7000/api/transactions/status. You should see `"status":"running"`.
+
+Before using transactions for the first time, run these in `Services/TransactionService`, with your own MySQL password. The password is stored outside the project, so it is never committed.
+
+```powershell
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "server=localhost;port=3306;user=root;password=YOUR_PASSWORD;database=FinanceTransactionsDb"
+dotnet ef database update
+```
+
+`TransactionService.http` has ready-made requests to save and list transactions.
 
 For the frontend, run `npm run dev` in `frontend/finance-web` and open http://localhost:5173.
